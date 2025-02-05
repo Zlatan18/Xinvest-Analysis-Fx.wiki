@@ -3,3 +3,5 @@ Danh sách các mã cổ phiếu có khối lượng giao dịch lớn của t�
 ACB
 ![image](https://github.com/user-attachments/assets/c13f1d71-76b2-4e35-9d79-0c4a90bbedf2)
 HDB
+![image](https://github.com/user-attachments/assets/e341c57c-e532-42c7-b855-24eedf75f3f8)
+HPG
