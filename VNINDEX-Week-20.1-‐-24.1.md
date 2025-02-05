@@ -7,3 +7,5 @@ HDB
 HPG
 ![image](https://github.com/user-attachments/assets/2de5d3f7-86c8-4bc8-aa33-f07349e02f00)
 KDH
+![image](https://github.com/user-attachments/assets/b0229edb-2479-4382-a001-37b0e6ee8846)
+DXG
